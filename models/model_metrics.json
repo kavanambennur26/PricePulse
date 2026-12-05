@@ -1,0 +1,42 @@
+{
+    "target": "DailyDemand",
+    "features": [
+        "ProductCode",
+        "CountryCode",
+        "Year",
+        "Month",
+        "Day",
+        "DayOfWeek",
+        "IsWeekend",
+        "Quarter",
+        "DemandLag1",
+        "DemandLag7",
+        "DemandLag14",
+        "DemandRolling7",
+        "DemandRolling30",
+        "PreviousPrice"
+    ],
+    "split_date": "2011-09-29",
+    "training_records": 1739293,
+    "testing_records": 380401,
+    "results": [
+        {
+            "model_name": "Random Forest",
+            "MAE": 4.5608540135592905,
+            "RMSE": 25.612768958376442,
+            "R2": 0.15159370091872004,
+            "training_time_seconds": 188.76831470010802,
+            "test_prediction_time_seconds": 0.917951200157404
+        },
+        {
+            "model_name": "XGBoost",
+            "MAE": 4.703320559715469,
+            "RMSE": 26.008962276970184,
+            "R2": 0.12514340512404676,
+            "training_time_seconds": 28.544620600063354,
+            "test_prediction_time_seconds": 0.7451117001473904
+        }
+    ],
+    "best_model": "Random Forest",
+    "best_model_mae": 4.5608540135592905
+}

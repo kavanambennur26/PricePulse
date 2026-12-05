@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+flink_venv/
+tf_venv/
+flink_temp/
+.pytest_cache/
+.streamlit/secrets.toml
+
+# Data files: retain required datasets only
+data/*
+!data/online_retail_cleaned.csv
+!data/flink_sample.csv
+
+# Generated reports and large Flink outputs
+reports/demand_sliding_windows.csv
+reports/demand_sliding_windows.csv.gz
+reports/flink_demand_windows_run1/
+reports/flink_sample_output/
+
+# Temporary files
+*.log
+.DS_Store
+api_before_*.py
+app_before_*.py
+*.class
+models/random_forest_model.pkl
+models/random_forest_model.pkl
