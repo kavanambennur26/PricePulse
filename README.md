@@ -1,5 +1,8 @@
+# PricePulse â€“ AI-Powered Dynamic Pricing Platform
 
-# PricePulse – AI-Powered Dynamic Pricing Platform
+**Live Demo:** [Open PricePulse Dashboard](https://pricepulse-ez3ecep3bshnjcncdmzjdn.streamlit.app/)
+
+**GitHub Repository:** [kavanambennur26/PricePulse](https://github.com/kavanambennur26/PricePulse)
 
 PricePulse is an intelligent dynamic pricing platform that uses machine learning, demand forecasting, competitor price intelligence, and inventory analysis to recommend adaptive product prices.
 
@@ -90,7 +93,7 @@ API documentation: http://127.0.0.1:8000/docs
 |---|---:|---:|
 | MAE | 4.561 | 4.703 |
 | RMSE | 25.613 | 26.009 |
-| R² | 0.152 | 0.125 |
+| RÂ² | 0.152 | 0.125 |
 
 Random Forest was selected because it achieved the lower test MAE. XGBoost achieved the target MAE below 8.
 
@@ -105,7 +108,7 @@ Random Forest was selected because it achieved the lower test MAE. XGBoost achie
 
 ## Dataset
 
-The project uses historical Online Retail transaction data.
+The project uses historical Online Retail transaction data. The preprocessed feature dataset is stored in compressed CSV format for efficient deployment.
 
 ## Disclaimer
 
