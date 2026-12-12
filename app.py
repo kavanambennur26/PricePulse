@@ -27,7 +27,7 @@ st.set_page_config(
 
 BASE_DIR = Path(__file__).resolve().parent
 
-DATA_FILE = BASE_DIR / "data" / "product_daily_features.csv"
+DATA_FILE = BASE_DIR / "data" / "product_daily_features.csv.gz"
 MODEL_FILE = BASE_DIR / "models" / "best_model.pkl"
 METRICS_FILE = BASE_DIR / "models" / "model_metrics.json"
 
@@ -172,7 +172,7 @@ if not MODEL_FILE.exists():
 
 if not DATA_FILE.exists():
     st.error(
-        "Feature dataset not found. Check data/product_daily_features.csv."
+        "Feature dataset not found. Check data/product_daily_features.csv.gz."
     )
     st.stop()
 

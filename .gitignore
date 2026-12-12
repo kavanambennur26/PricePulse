@@ -12,7 +12,7 @@ flink_temp/
 data/*
 !data/online_retail_cleaned.csv
 !data/flink_sample.csv
-
+!data/product_daily_features.csv.gz
 # Generated reports and large Flink outputs
 reports/demand_sliding_windows.csv
 reports/demand_sliding_windows.csv.gz
