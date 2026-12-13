@@ -35,7 +35,7 @@ SLIDING_WINDOW_FILE = (
     BASE_DIR / "reports" / "demand_sliding_windows.csv"
 )
 
-API_BASE_URL = "http://127.0.0.1:8000"
+API_BASE_URL = "https://pricepulse-api-il11.onrender.com"
 
 FEATURES = [
     "ProductCode",
